@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jenkins
+  namespace: ci-cd
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: jenkins
+  template:
+    metadata:
+      labels:
+        app: jenkins
+    spec:
+      containers:
+      - name: jenkins
+        image: gowrishankar127/jenkins:lts-jdk17
+        ports:
+        - containerPort: 8080
+        volumeMounts:
+        - name: jenkins-storage
+          mountPath: /var/jenkins_home   
+      volumes:
+      - name: jenkins-storage
+        persistentVolumeClaim:
+          claimName: ci-cd-pvc
+      imagePullSecrets:
+      - name: imagecred

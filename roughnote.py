@@ -10,11 +10,12 @@
 #nums = [3, 7, 11, 8, 13]
 #game(nums)
 
-nums = [3, 7, 11, 8, 13]
-for x in nums:
-    if x == 11:
-      chars = nums.index(x)
+# nums = [3, 7, 11, 8, 13]
+# for x in nums:
+#     if x == 11:
+#       chars = nums.index(x)
     
 
-print(chars)
+# print(chars)
+
 

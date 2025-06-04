@@ -6,8 +6,38 @@
 #       continue
 #    else:
 #        print(x)
-for x in range(1,10):
-    if x==5:
-        continue
-    else:
-        print(x, end="")
+#for x in range(1,10):
+#    if x==5:
+#       continue
+#   else:
+
+#print(x, end="")
+
+# import time
+# def call():
+#     print("hello world")
+
+# time.sleep(5)
+
+# call()
+
+# number = 17
+
+# print(number + 3)
+
+
+
+def enable(*args, **kwargs):
+    print(f"sdd{args}")
+
+def disable(*args, **kwargs):
+    print(f"{kwargs}")
+
+gow = ["badhb", "bhwdb", 9 , {"game": "hiwead", "game": "hiwd"}, "josdj"]
+
+enable(*gow, **gow)
+
+
+
+
+
