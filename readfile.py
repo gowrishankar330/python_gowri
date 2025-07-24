@@ -1,4 +1,4 @@
-#file_path = "/Users/rgowrishankar/python project/output.txt"
+#file_path = "/Users/gowrishankar/python_gowri/text.txt"
 #try:
 #    with open(file_path, "r") as file:
 #        content = file.read()
@@ -8,12 +8,12 @@
 
 import json
 import csv
-file_path = "/Users/rgowrishankar/python project/examples.py/input.csv"
+file_path = "/Users/gowrishankar/python_gowri/examples.py/input.csv"
 try:
     with open(file_path, "r") as file:
        # content = json.load(file)
          content = csv.reader(file)
          for x in content:
-             print("\n", x[2])
+             print("\n", x[0])
 except FileNotFoundError:
     print("file doesnt exists")

@@ -26,7 +26,7 @@ employee2 = employee("nishanth", 100000)
 employee3 = employee("BSD", 200000)
 employee4 = employee("sabir", 150000)
 
-print(employee.state(employee1))
+employee1.state()
 print(employee.get_count())
 print(employee.count)
 print(employee.get_salary_ave())

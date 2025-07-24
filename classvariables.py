@@ -14,9 +14,9 @@ student2 = student("harish", 12, "pink")
 student3 = student("nirmal", 13, "green")
 
 #print(student.from_place)
-#print(student2.age)
+print(student2.age)
 #print(student2.from_place)
-#print(student3.colour)
+print(student3.colour)
 #print(student2.from_place)
 #print(student.num_of_studets)
 

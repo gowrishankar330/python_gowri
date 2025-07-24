@@ -1,6 +1,6 @@
 games = ["cricket", "football", "kabaddi", "tennis", "racing" ]
 #print("football" in games)
-print(len(games[1]))
+print(len(games))
 # print(help(games))
 #games[2]="koko"
 #games.append("koko")

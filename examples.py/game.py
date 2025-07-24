@@ -19,7 +19,7 @@ while is_running:
             print("number is too low")
         else:
             print(f"{answer} is correct")
-            is_running == False
+            is_running = False
     else:
         print("enter a valid number")
 print(f"you took {guesses} guesses to arrive")

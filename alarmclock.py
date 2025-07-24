@@ -4,7 +4,7 @@ import pygame
 
 def set_alarm_time(alarm_set):
     print(f"alarm is set to {alarm_set} ")
-    sound_file = "/Users/rgowrishankar/python project/morning_flower.mp3"
+    sound_file = "/Users/gowrishankar/python_gowri/morning_flower.mp3"
     is_running = True
      
     while is_running:

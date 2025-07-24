@@ -41,13 +41,13 @@
 #    return price*(1-discount)*(1+tax)
 #print(net_price(333))
 
-#import time
-#def timer(end, start=0):
-#    for x in range(start, end):
-#        print(x)
-#        time.sleep(1)
-#    print("done!")    
-#timer(10,5)
+import time
+def timer(end, start=0):
+   for x in range(start, end):
+       print(x)
+       time.sleep(1)
+   print("done!")    
+timer(10,5)
 
 #def call(greetings,title,first_name,last_name):
 #    first_name= first_name.capitalize()
@@ -99,9 +99,9 @@
 
 
 
-def label(*person, **adress):
-    for x in person:
-        print(x,end="")
-    print()
-    print(f"{adress.get('area')} {adress.get('state')} {adress.get('pincode')}")
-label("Dr.","kavi","deva"," ","MEM",area="thiruvanmiyur",state="tamilnadu",pincode=614804)
+# def label(*person, **adress):
+#     for x in person:
+#         print(x,end="")
+#     print()
+#     print(f"{adress.get('area')} {adress.get('state')} {adress.get('pincode')}")
+# label("Dr.","kavi","deva"," ","MEM",area="thiruvanmiyur",state="tamilnadu",pincode=614804)
