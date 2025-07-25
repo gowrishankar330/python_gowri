@@ -1,0 +1,29 @@
+---
+- name: Install Git and copy project files
+  hosts: all
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+
+    - name: Install git
+      apt:
+        name: git
+        state: present
+
+    - name: Verify git installation
+      command: git --version
+      register: git_version
+      ignore_errors: yes
+
+    - name: Show git version
+      debug:
+        var: git_version.stdout
+
+    - name: Copy python_gowri files to managed nodes
+      copy:
+        src: /home/ubuntu/python/python_gowri/
+        dest: /opt/python_gowri/
+        owner: root
+        group: root
+        mode: '0755'
